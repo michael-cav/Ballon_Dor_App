@@ -367,7 +367,7 @@ def main():
         if test == 'Weight profile':
             alternative_weights = PRESETS[st.selectbox('Alternative profile', list(PRESETS), index=1)]
         elif test == 'Domestic minutes':
-            alternative_minimum = st.slider('Alternative domestic minutes', 90, 4000, min(3000, minimum + 360), step=45)
+            alternative_minimum = st.slider('Alternative domestic minutes', 90, 3000, min(3000, minimum + 360), step=90)
         else:
             alternative_share = st.slider('Alternative UCL share (%)', 0, 50, 25, step=5) / 100
         scenario, _, _, _, _ = build_model(domestic, champions, alternative_minimum,
